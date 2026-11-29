@@ -568,10 +568,10 @@ button {
 /* Signature Spotlight */
 .spotlight-card {
   display: grid;
-  grid-template-columns: 1.02fr 1fr;
-  gap: 3rem;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 2.5rem;
   align-items: center;
-  padding: 2.5rem;
+  padding: 2.25rem;
   border-radius: var(--radius-lg);
   background: linear-gradient(145deg, rgba(25, 21, 31, 0.92), rgba(12, 10, 15, 0.96));
   border: 1px solid var(--border-subtle);
@@ -593,6 +593,9 @@ button {
 }
 
 .spotlight-media {
+  max-width: 340px;
+  width: 100%;
+  justify-self: center;
   border-radius: var(--radius-md);
   border: 1px solid rgba(212, 175, 55, 0.25);
   background: var(--bg-obsidian);
@@ -600,8 +603,10 @@ button {
 
 .spotlight-media img {
   width: 100%;
+  max-height: 460px;
   height: auto;
   object-fit: contain;
+  margin-inline: auto;
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
