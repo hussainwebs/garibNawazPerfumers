@@ -2226,6 +2226,25 @@ html[data-theme="light"] .bag-panel {
   background: linear-gradient(165deg, #ffffff 0%, #f6f0e6 100%);
 }
 
+html[data-theme="light"] .luxury-modal-close,
+html[data-theme="light"] .luxury-modal-nav {
+  background: rgba(255, 255, 255, 0.92);
+  color: #1a161d;
+  border-color: rgba(155, 115, 22, 0.45);
+  box-shadow: 0 4px 14px rgba(26, 22, 29, 0.14);
+}
+
+html[data-theme="light"] .luxury-modal-close:hover,
+html[data-theme="light"] .luxury-modal-nav:hover {
+  background: var(--gold-gradient);
+  color: #0b090c;
+  border-color: transparent;
+}
+
+html[data-theme="light"] .modal-zoom-badge {
+  color: #f8f5ef;
+}
+
 html[data-theme="light"] .luxury-modal-media {
   background: #f2ece2;
 }
